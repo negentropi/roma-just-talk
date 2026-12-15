@@ -4,7 +4,6 @@
   <p>Turn dictation from sequential to parallel: speak while you trigger, instead of triggering before you speak.</p>
   
 
-  [![License](https://img.shields.io/badge/License-GPL%20v3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
   ![GitHub all releases](https://img.shields.io/github/downloads/happyf-weallareeuropean/roma-just-talk/total)
   [![Follow @Hft_freedom on X](https://img.shields.io/badge/Follow-%40Hft__freedom-111111?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Hft_freedom)
  
